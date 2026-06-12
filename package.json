@@ -1,0 +1,19 @@
+{
+  "name": "swach-kitchen-billing-system",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --workspace frontend",
+    "build": "npm run build --workspaces",
+    "typecheck": "npm run typecheck --workspaces",
+    "lint": "npm run lint --workspaces"
+  },
+  "workspaces": [
+    "frontend",
+    "backend",
+    "printserver"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
